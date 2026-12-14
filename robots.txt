@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
-
 Sitemap: https://studio-rinaldi-montalbano.vercel.app/sitemap.xml
